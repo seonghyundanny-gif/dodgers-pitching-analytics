@@ -102,7 +102,7 @@ Coefficient units follow the underlying outcome. For `OI_Margin_Pct`, values are
 
 ## Important intermediate tables
 
-The `data/snapshots/` directory preserves inherited analysis artifacts for auditability. These are not the canonical project inputs.
+The `data/snapshots/` directory preserves analysis artifacts from earlier project stages for auditability. These are not the canonical project inputs.
 
 | File | Unit | Purpose |
 | --- | --- | --- |

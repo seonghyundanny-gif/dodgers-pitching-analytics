@@ -48,7 +48,7 @@ The 2026 values are preliminary, in-season estimates. All financial outcomes are
 7. Financial estimates were normalized to numeric dollars/fractions and merged by team-season.
 8. Analysis tables were validated for duplicate keys, missingness, plausible ranges, and small-inning observations.
 
-The checked-in `data/processed/` tables are the stable review inputs. The collection scripts show how API/web inputs were assembled, but the inherited archive does not contain a single fully automated merge that reconstructs every final pitcher field from scratch. This is documented as a reproducibility limitation.
+The checked-in `data/processed/` tables are the stable review inputs. The collection scripts show how API/web inputs were assembled, but the earlier working files do not contain a single fully automated merge that reconstructs every final pitcher field from scratch. This is documented as a reproducibility limitation.
 
 ## Pitcher-level models
 

@@ -53,7 +53,7 @@ The financial results are best read as a signal that the Dodgers' broader post-2
 - WAR/IP is a volatile ratio, and the postseason outcome is a non-official proxy.
 - The DiD has only six team clusters, so conventional cluster-robust p-values may be too optimistic.
 - Pre-treatment revenue trends are not perfectly parallel, and peer selection is judgment-based.
-- Financial inputs are external estimates, not audited statements; exact page-level provenance was not preserved for some inherited values.
+- Financial inputs are external estimates, not audited statements; exact page-level provenance was not preserved for some values collected in an earlier phase of the project.
 - The 2026 financial values are preliminary and in-season.
 
 ## Recommended next step

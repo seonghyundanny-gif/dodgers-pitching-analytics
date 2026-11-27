@@ -75,7 +75,7 @@ The primary statistical result table is:
 
 - `data/processed/did_regression_results.csv`
 
-The `data/snapshots/` directory contains inherited intermediates used for auditability. It should not silently override the canonical processed files.
+The `data/snapshots/` directory contains intermediate files from earlier project stages used for auditability. It should not silently override the canonical processed files.
 
 ## Pipeline map
 
@@ -116,7 +116,7 @@ python3 scripts/collect/collect_cbt_tax.py
 python3 scripts/collect/collect_attendance.py
 ```
 
-Preparation scripts then normalize and merge inputs. Check each script's input/output paths before running because the project layout separates `data/raw`, `data/processed`, and inherited `data/snapshots`.
+Preparation scripts then normalize and merge inputs. Check each script's input/output paths before running because the project layout separates `data/raw`, `data/processed`, and earlier-stage `data/snapshots`.
 
 Important: this path is **not a guaranteed clean-room rebuild**. The original collection script intentionally emits missing WAR and IL fields; retained FanGraphs exports and separate injury outputs must be merged. Exact source URLs/access dates for manually supplied financial estimates were not preserved. Therefore, do not overwrite the canonical processed tables until row counts, keys, and key estimates have been compared.
 

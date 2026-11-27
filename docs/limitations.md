@@ -16,7 +16,7 @@ Injury can reduce innings, so contemporaneous `IP_decimal` may sit downstream of
 
 ### IL-day measurement
 
-`IL_days` is reconstructed from transaction text, not obtained as an official duration field. The parser can miss wording variants, name changes, overlapping stints, transfers, retroactive placements, or placements that remain open past the collection window. In the inherited pipeline, an open stint without an in-year activation has a missing duration, and later cleaning can turn missing player-season IL values into zero. This can understate injury time and misclassify missingness as health.
+`IL_days` is reconstructed from transaction text, not obtained as an official duration field. The parser can miss wording variants, name changes, overlapping stints, transfers, retroactive placements, or placements that remain open past the collection window. In the original pipeline, an open stint without an in-year activation has a missing duration, and later cleaning can turn missing player-season IL values into zero. This can understate injury time and misclassify missingness as health.
 
 ### Distributional mismatch
 
@@ -90,7 +90,7 @@ The 2026 panel is in-season and estimated. It is not directly comparable to fina
 
 - Exact source URLs and access dates were not preserved for manually supplied financial values.
 - API raw responses were not archived, so a future pull may differ from the checked-in snapshot.
-- The inherited collection stage leaves WAR and IL fields blank before separate/manual merges; no single command currently reconstructs every final pitcher field solely from raw sources.
+- The original collection stage leaves WAR and IL fields blank before separate/manual merges; no single command currently reconstructs every final pitcher field solely from raw sources.
 - Web-table scrapers are vulnerable to layout and access-policy changes.
 - The packaged Tableau workbook may require Tableau Desktop/Public and is not validated in headless CI.
 - PDF/DOCX generation can vary with fonts and operating-system rendering.

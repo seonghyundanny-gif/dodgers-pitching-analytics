@@ -1,6 +1,6 @@
 # Data Sources and Provenance
 
-This document separates known source provenance from gaps in the inherited project archive. Where an original access date or page-level citation was not preserved, it is marked as unknown rather than inferred.
+This document separates known source provenance from gaps in the project's earlier working files. Where an original access date or page-level citation was not preserved, it is marked as unknown rather than inferred.
 
 ## Source inventory
 
@@ -13,8 +13,8 @@ This document separates known source provenance from gaps in the inherited proje
 | Road attendance and postseason home games | Major League Baseball | [MLB Stats API schedule](https://statsapi.mlb.com/api/v1/schedule) | LAD, selected seasons | `scripts/collect/collect_attendance.py` | Not preserved | Attendance is averaged over road games with reported values |
 | Payroll allocations | Spotrac | Season-specific Dodgers payroll pages, e.g. `https://www.spotrac.com/mlb/los-angeles-dodgers/payroll/{season}/` | LAD, selected seasons | `scripts/collect/collect_team_financials.py` | Not preserved | HTML tables can change; outputs should be treated as snapshots |
 | Competitive Balance Tax | Spotrac | Season-specific Dodgers tax pages, e.g. `https://www.spotrac.com/mlb/los-angeles-dodgers/tax/{season}/` | LAD, selected seasons | `scripts/collect/collect_cbt_tax.py` | Not preserved | Tax table labels are parsed from HTML |
-| Dodgers and peer revenue, value, operating income, player expense, ticket metrics | Forbes-style public estimates supplied with the original project | Original page-level URLs not preserved | Six teams, 2017–2026 | `data/raw/financials/comparable_teams_financials_raw.csv`; values embedded in inherited merge scripts | Not preserved | Not audited financial statements; 2026 is preliminary/in-season |
-| Regular-season wins | MLB / inherited project table | Exact page/API call not preserved | LAD selected seasons | `data/processed/team_financials.csv` | Not preserved | Used descriptively |
+| Dodgers and peer revenue, value, operating income, player expense, ticket metrics | Forbes-style public estimates collected manually in an earlier phase of the project | Original page-level URLs not preserved | Six teams, 2017–2026 | `data/raw/financials/comparable_teams_financials_raw.csv`; values embedded in earlier merge scripts | Not preserved | Not audited financial statements; 2026 is preliminary/in-season |
+| Regular-season wins | MLB / earlier-phase project table | Exact page/API call not preserved | LAD selected seasons | `data/processed/team_financials.csv` | Not preserved | Used descriptively |
 
 ## Derived data lineage
 
@@ -39,7 +39,7 @@ Public six-team financial estimates
 
 ### Financial estimates
 
-The financial files were inherited with the project, but the archive does not preserve the exact original Forbes article/profile URL for each team-year or the date each value was accessed. The values should therefore be described as **Forbes-style public estimates**, not as verified audited figures or directly cited Forbes observations.
+The financial files were compiled manually in an earlier phase of the project, and those working files did not record the exact original Forbes article/profile URL for each team-year or the date each value was accessed. The values should therefore be described as **Forbes-style public estimates**, not as verified audited figures or directly cited Forbes observations.
 
 Before using the dataset in publication, the preferred remediation is to add a row-level provenance table containing:
 
@@ -72,4 +72,4 @@ When presenting results, cite the source and the transformation separately. Exam
 
 For financial results, use qualified wording:
 
-> Financial outcomes are based on public external estimates rather than audited club statements; the exact page-level provenance for some inherited values was not preserved, and 2026 values are preliminary.
+> Financial outcomes are based on public external estimates rather than audited club statements; the exact page-level provenance for some earlier-phase values was not preserved, and 2026 values are preliminary.

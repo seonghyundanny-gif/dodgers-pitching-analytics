@@ -123,7 +123,7 @@ The repository includes processed data so the analysis can be reviewed without r
 
 - MLB performance, roster, transaction, and schedule data come from MLB Stats API and Baseball Savant/Statcast workflows; regular-season WAR and postseason inputs also use retained FanGraphs exports.
 - Payroll and CBT inputs come from Spotrac pages. Financial outcomes are Forbes-style public estimates, not audited club financial statements.
-- Page-level source URLs and original access dates for some manually supplied financial estimates were not preserved in the inherited archive. This provenance gap is documented rather than reconstructed from memory.
+- Page-level source URLs and original access dates for some manually supplied financial estimates were not recorded in the project's earlier working files. This provenance gap is documented rather than reconstructed from memory.
 - `Postseason_WAR_proxy` is a simplified FIP-based approximation, not official FanGraphs WAR.
 - `IL_days` is reconstructed from transaction text. Open stints without an activation in the same calendar-year pull are not fully measured.
 - The bridge analysis does not support a direct velocity-to-revenue pathway after annualized first differencing.
