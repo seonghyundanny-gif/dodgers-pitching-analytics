@@ -2,6 +2,7 @@
 
 **Do harder-throwing pitchers create enough performance value to justify greater injury risk?** This project studies 221 Los Angeles Dodgers pitcher-seasons and a six-team financial panel using Python, Excel, Tableau, and exploratory econometrics.
 
+I started this analysis in summer 2026 and later led it as an Economics Club project.
 This project was conducted as a research project of the Saddleback College Economics Club, which I led as Vice President. The findings were presented to students on campus.
 
 > **한국어 요약:** LA 다저스 투수의 구속, 부상일수, WAR 효율 간의 관계와 2024년 이후 구단 재무 변화를 분석한 데이터 분석 포트폴리오입니다. 구속은 부상 위험과 정규시즌 효율 모두와 양(+)의 관계를 보였지만, 관찰자료이므로 인과관계로 단정하지 않습니다. 2026년 재무 수치는 시즌 진행 중 잠정 추정치입니다.
